@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat LAN GitHub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section id="loginScreen" class="login-card">
+      <div class="brand">
+        <div class="logo">💬</div>
+        <div>
+          <h1>Chat LAN</h1>
+          <p>Chat simples para rodar direto no GitHub Pages.</p>
+        </div>
+      </div>
+
+      <label>Seu nome</label>
+      <input id="nameInput" type="text" placeholder="Ex: Gustavo" maxlength="30" autocomplete="name" />
+
+      <label>Nome da sala</label>
+      <input id="roomInput" type="text" placeholder="Ex: amigos" maxlength="40" autocomplete="off" />
+
+      <label>Senha da sala <span>opcional, mas recomendado</span></label>
+      <input id="passwordInput" type="password" placeholder="Ex: 1234" maxlength="80" autocomplete="off" />
+
+      <button id="enterButton">Entrar no chat</button>
+
+      <p class="hint">
+        Seu amigo precisa abrir o mesmo link, usar o mesmo nome da sala e a mesma senha.
+      </p>
+
+      <div id="loginError" class="error hidden"></div>
+    </section>
+
+    <section id="chatScreen" class="chat-card hidden">
+      <header class="chat-header">
+        <div>
+          <h2 id="roomTitle">Sala</h2>
+          <p id="connectionStatus">Conectando...</p>
+        </div>
+        <button id="leaveButton" class="ghost">Sair</button>
+      </header>
+
+      <div id="messages" class="messages"></div>
+
+      <form id="messageForm" class="message-form">
+        <input id="messageInput" type="text" placeholder="Digite sua mensagem..." maxlength="500" autocomplete="off" />
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
